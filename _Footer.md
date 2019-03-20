@@ -1,1 +1,1 @@
-Come check out our social links: [Discord](https://discord.gg/7X5r9BT), [Reddit](https://www.reddit.com/r/GlobalGreenOfficial/), [Telegram](https://t.me/GlobalGreen_official)
+Come check out our social links: [Discord](https://discord.gg/7X5r9BT), [Reddit](https://www.reddit.com/r/GlobalGreenOfficial/), [Telegram](https://t.me/GlobalGreen_official), [Twitter](https://twitter.com/_globalgreen)
