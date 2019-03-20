@@ -3,7 +3,7 @@ A Quark based coin must meet the following requirements in order to get synchron
 - 3 enabled masternodes with a unique external IP address.
 
 Instructions to setup a masternode can be found in the following article: 
-
+https://github.com/broomez420/GlobalGreen-GGN/wiki/How-do-I-setup-a-masternode-(Quark)
 
 - 4 wallets that remain online. (make sure that the standby settings of the machines are disabled)
 
