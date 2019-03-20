@@ -68,7 +68,7 @@ tar -xzvf globalgreen-qt-linux.tar.gz
 
 **Install the daemon and tools.**
 
-sudo mv globalgreend globalgreen-cli examplecoin-tx /usr/bin/
+sudo mv globalgreend globalgreen-cli globalgreen-tx /usr/bin/
 
 **Create the config file.**
 
