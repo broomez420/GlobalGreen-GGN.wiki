@@ -57,6 +57,7 @@ sudo apt-get install libdb4.8-dev libdb4.8++-dev
 **Download the daemon and tools from**
 
 
+THE LINK WILL BE HERE SOON
 
 
 
